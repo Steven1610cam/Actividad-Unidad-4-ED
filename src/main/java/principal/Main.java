@@ -1,6 +1,7 @@
 package principal;
 
 import arboles.Emergencia;
+import grafos.GrafoRutas;
 
 /**
  *
@@ -12,7 +13,8 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Emergencia.ejecutar();   
+        Emergencia.ejecutar();
+        GrafoRutas.ejecutar();
 
     }
 }
